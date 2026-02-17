@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Campaign Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <h1>Campaign Generator</h1>
+
+    <form action="{{ url_for('generate_campaign') }}" method="POST">
+        <input name="product" placeholder="Product" required>
+        <input name="audience" placeholder="Target Audience" required>
+
+        <select name="platform">
+            <option>Facebook</option>
+            <option>Instagram</option>
+            <option>Google Ads</option>
+            <option>LinkedIn</option>
+        </select>
+
+        <input name="budget" placeholder="Budget" required>
+        <textarea name="goal" placeholder="Campaign Goal"></textarea>
+
+        <button type="submit">Generate Campaign</button>
+    </form>
+
+    
+    <div class="result">
+    
+    </div>
+
+</div>
+
+</body>
+</html>
